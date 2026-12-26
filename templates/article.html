@@ -2,271 +2,91 @@
 
 {% block title %}Pubblicazioni e premi{% endblock %}
 
+{% macro voce(anno, titolo) %}
+<li><span class="anno">{{ anno }}</span><div><h3>{{ titolo }}</h3><p>{{ caller() }}</p></div></li>
+{% endmacro %}
+
 {% block content %}
-<section style="max-width: 100%; margin: 0 auto;">
-    
-    <!-- Titolo principale con sfondo crema e testo blu scuro -->
-    <div style="padding: 15px; text-align: center; 
-                font-size: 30px; font-weight: bold; color: #006888;
-                text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); border-radius: 6px;">
-        PUBBLICAZIONI E PREMI
-    </div><br>
+<div class="testata-pagina"><div class="wrap"><h1>Pubblicazioni e premi</h1></div></div>
 
-    <!-- Sezione Premi -->
-    <div style="background: rgba(245, 241, 233, 0.5); padding: 20px; border-radius: 6px; margin-bottom: 40px;">
-        <h2 style="text-align: center; color: #006888; text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);">PREMI</h2>
-        <ul>
-            <li><strong>Premio Giovani per la Clinica 2024</strong><br>
-                Federazione Italiana Associazioni di Psicoterapia. X Congresso, 4-6 Ottobre 2024.<br>
-                Classificazione in graduatoria: Primo<br>
-                Data: 6/10/2024
-            </li>
-            <li><strong>Premio di Laurea. Libera Università degli studi 'Maria SS. Assunta' di ROMA</strong><br>
-                “A nome del Rettore l'invito alla Cerimonia di premiazione dei laureati che hanno terminato gli studi con regolarità, pieni voti e lode (a.a. 2016-2017) che si svolgerà il 12 novembre alle ore 16.00 nell'Aula Magna del nostro Ateneo”.<br>
-                Data: 12/11/2018
-            </li>
+<section class="sezione">
+    <div class="wrap">
+        <h2>Premi</h2>
+        <ul class="elenco">
+            {% call voce('2024', 'Premio Giovani per la Clinica 2024') %}Federazione Italiana Associazioni di Psicoterapia. X Congresso, 4-6 Ottobre 2024.<br>Classificazione in graduatoria: Primo<br>Data: 6/10/2024{% endcall %}
+            {% call voce('2018', "Premio di Laurea. Libera Università degli studi 'Maria SS. Assunta' di ROMA") %}“A nome del Rettore l'invito alla Cerimonia di premiazione dei laureati che hanno terminato gli studi con regolarità, pieni voti e lode (a.a. 2016-2017) che si svolgerà il 12 novembre alle ore 16.00 nell'Aula Magna del nostro Ateneo”.<br>Data: 12/11/2018{% endcall %}
         </ul>
     </div>
-
-    <!-- Sezione Pubblicazioni e Tesi -->
-    <div style="background: rgba(245, 241, 233, 0.5); padding: 20px; border-radius: 6px; margin-bottom: 40px;">
-        <h2 style="text-align: center; color: #006888; text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);">PUBBLICAZIONI E TESI</h2>
-        <ul>
-            <li><strong>Manuel Luciani, L'analisi didattica dello psicoterapeuta in formazione: un'integrazione psicoanalitica all'analisi transazionale</strong><br>
-                Rivista: Psichiatria e Psicoterapia<br>
-                Editore: Neopsiche, 38<br>
-                Luciani, M. (2025). L'analisi didattica dello psicoterapeuta in formazione: un'integrazione psicoanalitica all'analisi transazionale. Neopsiche, 38, pp. 41-62<br>
-                Data: 2025
-            </li>
-            <li><strong>Manuel Luciani, Modalità relazionali nel lavoro clinico con l'adolescente e la sua famiglia: un punto di vista psicodinamico integrato</strong><br>
-                Rivista: Psichiatria e Psicoterapia<br>
-                Editore: Giovanni Fioriti Editore<br>
-                Luciani, M. (2025). Modalità relazionali nel lavoro clinico con l'adolescente e la sua famiglia: un punto di vista psicodinamico integrato. Psichiatria e Psicoterapia (44) 1-2, pp. 49-75.<br>
-                DOI: <a href="doi.org/10.36131/psichpsicoterapia25010204">DOI: 10.36131/psichpsicoterapia25010204</a><br>
-                Data: 2025
-            </li>
-            <li><strong>Manuel Luciani, LA SINDROME EMERGENTE DELLA PERSONALITÀ AUTOLESIONISTICA IN ADOLESCENZA: UN’IPOTESI DIAGNOSITCA BASATA SUL PDM-2</strong><br>
-                Rivista: Psichiatria e Psicoterapia<br>
-                Editore: Giovanni Fioriti Editore<br>
-                Luciani, M. (2024). La sindrome emergente della personalità autolesionistica in adolescenza: un'ipotesi diagnostica basata sul PDM-2. Psichiatria e psicoterapia. 43 (1) 30-48.<br>
-                DOI: <a href="https://doi.org/10.36131/psichpsicoterapia240102">doi.org/10.36131/psichpsicoterapia240102</a><br>
-                Data: 1/2024
-            </li>
-            <li><strong>Manuel Luciani, L’IMMAGINARIO NELLA PRATICA CLINICA: UN CASO CLINICO CON IL MODELLO DELLA PSICOTERAPIA PSICODINAMICA INTEGRATA ORIENTATA DALLA PSICOANALISI.</strong><br>
-                Tesi Diploma in Psicoterapia, Istituto di Psicoterapia Psicodinamica IPPI, Firenze.<br>
-                Relatore: Alessio Gori<br>
-                Data: 2023<br>
-            </li>
-            <li><strong>Andrea Fontana, Manuel Luciani, LE ADOLESCENZE COME TRAIETTORIE ESISTENZIALI: UNA PROSPETTIVA CLINICA</strong><br>
-                Titolo del libro: Manuale di psicoterapia umanistica-esistenziale (Biondi, Filastro, a cura di). Editore: Alpes.<br>
-                <a href="https://www.alpesitalia.it">www.alpesitalia.it</a><br>
-                Data: 2021.
-            </li>
-            <li><strong>Manuel Luciani, DISMORFIA MUSCOLARE: QUANDO L'IDEALE FEMMINILE DIVENTA AUTODISTRUTTIVO.</strong><br>
-                Articolo divulgativo specialistico neuroscienze su rivista online.<br>
-                <a href="https://www.stateofmind.it/2022/10/dismorfia-muscolare-donne/">State Of Mind</a><br>
-                Data: 13/10/2022
-            </li>
-            <li><strong>Manuel Luciani, IL PROGETTO RIABILITATIVO PER ADULTI CON DISABILITÀ INTELLETTIVA E DISTURBO DELLO SPETTRO AUTISTICO: UNA TEORIA INTEGRATA.</strong><br>
-                Articolo divulgativo specialistico neuroscienze su rivista online.<br>
-                <a href="https://www.stateofmind.it/2021/12/disabilita-autismo-riabilitazione/">State Of Mind</a><br>
-                Data: 20/12/2021
-            </li>
-            <li><strong>Manuel Luciani, RENDIMENTO SCOLASTICO IN ADOLESCENZA: METODO DI STUDIO, EMOZIONI, DIMENSIONE RELAZIONALE.</strong><br>
-                Articolo divulgativo specialistico neuroscienze su rivista online.<br>
-                <a href="https://www.stateofmind.it/2018/10/rendimento-scolastico-adolescenti/">State Of Mind</a><br>
-                Data: 24/10/2018
-            </li>
-            <li><strong>Manuel Luciani, SEX YOU CAN: QUANDO PARLARNE È MEGLIO CHE VERGOGNARSI.</strong><br>
-                Articolo divulgativo.<br>
-                <a href="https://iissweb.it/sexlog/sex-you-can-quando-parlarne-e-meglio-che-vergognarsi/">Istituto Italiano di Sessuologia Scientifica</a><br>
-                Data: 19/3/2018
-            </li>
-            <li><strong>Manuel Luciani, DISTURBI ALIMENTARI E PSICOSESSUOLOGIA: QUELLO CHE IL MEDICO NON VEDE.</strong><br>
-                Articolo divulgativo.<br>
-                <a href="https://iissweb.it/disturbi-alimentari-psicosessuologia-quello-medico-non-vede/">Istituto Italiano di Sessuologia Scientifica</a><br>
-                Data: 7/3/2018
-            </li>
-            <li><strong>Manuel Luciani, EIACULAZIONE PRECOCE: QUANDO LA MEDICINA SI CHIAMA 'AMORE'.</strong><br>
-                Articolo divulgativo.<br>
-                <a href="https://iissweb.it/eiaculazione-precoce-la-medicina-si-chiama-amore/">Istituto Italiano di Sessuologia Scientifica</a><br>
-                Data: 16/2/2018
-            </li>
-            <li><strong>Manuel Luciani, Fausto Maria Bonifacio, INCESTO E DISTURBO BORDERLINE DI PERSONALITÀ: SEMPRE IN BILICO.</strong><br>
-                Articolo divulgativo.<br>
-                <a href="https://iissweb.it/incesto-disturbo-borderline-personalita-sempre-bilico/">Istituto Italiano di Sessuologia Scientifica</a><br>
-                Data: 8/2/2018
-            </li>
-            <li><strong>Manuel Luciani, TRA SESSO E POTERE: IL RAPPORTO TRA POTERE E MOLESTIE SU LUOGO DI LAVORO.</strong><br>
-                Articolo divulgativo.<br>
-                <a href="https://iissweb.it/sesso-potere-rapporto-potere-molestie-sul-luogo-lavoro/">Istituto Italiano di Sessuologia Scientifica</a><br>
-                Data: 1/2018
-            </li>
-                    <li><strong>Manuel Luciani, HIV E ADOLESCENZA: PREVENZIONE CON I VIDEOGIOCHI</strong><br>
-                Articolo divulgativo.<br>
-                <a href="https://iissweb.it/sexlog/informazione-ed-educazione/hiv-adolescenza-prevenzione-videogiochi/">Istituto Italiano di Sessuologia Scientifica</a><br>
-                Data: 7/12/2017
-            </li>
-            <li><strong>Manuel Luciani, DONNE, MUSCOLI E SESSUALITÀ: TRA NORMALITÀ E PATOLOGIA.</strong><br>
-                Articolo divulgativo.<br>
-                <a href="https://iissweb.it/donne-muscoli-sessualita-normalita-patologia/">Istituto Italiano di Sessuologia Scientifica</a><br>
-                Data: 26/10/2017
-            </li>
-            <li><strong>Manuel Luciani, CENTERFOLD SYNDROME: QUANDO IL PARTNER DIVENTA UN OGGETTO.</strong><br>
-                Articolo divulgativo.<br>
-                <a href="https://iissweb.it/sexlog/centerfold-syndrome-partner-diventa-un-oggetto/">Istituto Italiano di Sessuologia Scientifica</a><br>
-                Data: 13/10/2017
-            </li>
-            <li><strong>Manuel Luciani, I MECCANISMI NEURALI DELLA TIME-BASED PROSPECTIVE MEMORY.</strong><br>
-                Articolo divulgativo specialistico neuroscienze su rivista online.<br>
-                <a href="https://www.stateofmind.it/2016/10/memoria-prospettica-meccanismi-neurali/">State Of Mind</a><br>
-                Data: 9/10/2016
-            </li>
-            <li><strong>Manuel Luciani, MENTALIZZAZIONE E ORGANIZZAZIONE DI PERSONALITÀ IN ADOLESCENZA: CONTRIBUTO EMPIRICO IN UN COMPITO DI OSTRACISMO ONLINE.</strong><br>
-                Istituzione: Università Lumsa<br>
-                Tesi di laurea magistrale, corso di laurea psicologia clinica del ciclo di vita, LM-51. Relatore, Prof. Andrea Fontana. Correlatore, Prof. Alessio Gori.<br>
-                a.a. 2016-2017
-            </li>
-            <li><strong>Manuel Luciani, RICORDARSI DI RICORDARE: MECCANISMI NEURALI DELLA TIME-BASED PROSPECTIVE MEMORY.</strong><br>
-                Istituzione: Università Lumsa<br>
-                Tesi di Laurea in Scienze e tecniche psicologiche, Classe L-24. Relatore: Prof. Marco Costanzi<br>
-                a.a. 2014-2015.
-            </li>
-        </ul>
-    </div>
-
-    <!-- Sezione Convegni e Seminari -->
-    <div style="background: rgba(245, 241, 233, 0.5); padding: 20px; border-radius: 6px; margin-bottom: 40px;">
-        <h2 style="text-align: center; color: #006888; text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);">CONVEGNI E SEMINARI</h2>
-        <ul>
-            <li><strong>LA POSIZIONE PSICOANALITICA NELLA PSICOTERAPIA E NELLA FORMAZIONE DELLO PSICOTERAPEUTA</strong><br>
-                Premio Giovani per l’attività clinica. X Congresso Fiap (Federeazione italiana delle associazioni di psicoterapia). 4-6 Ottobre 2024.<br>
-                Premio Primo posto.<br>
-                Ruolo: Relatore
-            </li>
-            <li><strong>LA VALUTAZIONE PSICODINAMICA INTEGRATA DELL’AUTOLESIONISMO IN ADOLESCENZA</strong><br>
-                Formazione Continua in Psicologia-PESI ITALIA, Webinar.<br>
-                Il Webinar avrà tra gli obiettivi quello di definire l’autolesionismo in adolescenza utilizzando gli studi della ricerca internazionale, constatando la presenza di un dibattito nella nosografia e nella classificazione del disturbo.<br>
-                Ruolo: Docente<br>
-                Data: 10/9/2024
-            </li>
-            <li><strong>INSEGNARE, SI PUÒ? BREVE GUIDA ALL'INSEGNAMENTO PER PSICOLOGI, LAUREATI E LAUREANDI IN PSICOLOGIA.</strong><br>
-                Ordine Psicologi Lazio, Consulta Giovani, Webinar.<br>
-                Sempre più colleghi si chiedono come poter accedere all'insegnamento nelle scuole e con la pubblicazione del nuovi bandi di concorso emergono numerosi dubbi a riguardo: a quali classi concorso posso accedere? Quali sono i requisiti richiesti? La Consulta dei Giovani Psicologi del Lazio presenterà un breve documento guida, elaborato con il supporto del Servizio Legale dell'Ordine degli Psicologi del Lazio, rivolto a psicologi, laureati e laureandi in psicologia.
-                Ruolo: RELATORE<br>
-                Data: 21/5/2020
-            </li>
-            <li><strong>WEBINAR 'TIROCINANDO - SECONDO INCONTRO DI ORIENTAMENTO AL TIROCINIO POST-LAUREAM IN PSICOLOGIA</strong><br>
-                Ordine Psicologi Lazio, Consulta Giovani, Webinar.<br>
-                La Consulta dei Giovani Psicologi del Lazio organizza quest'anno un secondo incontro per aiutarti a decidere al meglio il percorso di tirocinio da intraprendere, a saperne di più sugli aspetti normativi, le scadenze, gli ambiti di preferenza e le aspettative legate a questo percorso.
-                Ruolo: RELATORE
-                Data: 12/5/2020
-            </li>
-            <li><strong>L'importanza del momento presente - COME TROVARE LA GIUSTA CONCENTRAZIONE - i nemici della mente.</strong><br>
-                Online, Canale Youtube. Boxelive.<br>
-                Parliamo dell'importanza del momento presente, e di come ci siano alcuni fattori che ci impediscono di trovare la giusta concentrazione per porre in essere atteggiamenti vincenti. Analizzeremo alcuni costrutti e poi faremo un test dove ognuno potrà partecipare. Il test mirerà a sottolineare come alcuni fattori possono essere di ostacolo alla nostra concentrazione. Con noi ci sarà lo psicologo Manuel Luciani
-                Ruolo: RELATORE
-                Data: 5/4/2020
-            </li>
-            <li><strong>TIROCINANDO - INCONTRO DI ORIENTAMENTO AL TIROCINIO POST-LAUREAM IN PSICOLOGIA</strong><br>
-                Casa della partecipazione, via Sabelli 88A, Roma. Ordine Psicologi Lazio Consulta Giovani.<br>
-                Hai appena terminato la laurea magistrale e ora non ti resta che iniziare il tirocinio, l'ultimo passo che ti separa dall'abilitazione! Ma dove farlo? In che tipo di struttura? In Italia o all'estero? La Consulta dei Giovani Psicologi del Lazio ti aiuterà a decidere al meglio il percorso di tirocinio da intraprendere, a saperne di più sugli aspetti normativi, le scadenze, gli ambiti di preferenza e le aspettative legate a questo percorso.
-                Ruolo: RELATORE
-                Data: 27/1/2020
-            </li>
-            <li><strong>LO SPETTRO AUTOLESIONISTICO IN ADOLESCENZA</strong><br>
-                CONGRESSO SIPSIC (Società Italiana di Psicoterapia), Bologna.<br>
-                PRESENTAZIONE SEZIONE POSTER
-                Ruolo: RELATORE
-                Data: 5/10/2019
-            </li>
-            <li><strong>ADDICTION E SPETTRO AUTOLESIONISTICO IN ADOLESCENZA.</strong><br>
-                CONGRESSO SIPSIC (Società Italiana di Psicoterapia). Bologna. SIMPOSIO<br>
-                Ruolo: RELATORE
-                Data: 5/10/2019
-            </li>
-    </div>
-
-        <!-- Sezione Album Attestati e Premi -->
-<div style="background: rgba(249, 241, 226, 0.6); padding: 30px; border-radius: 8px; margin-bottom: 60px;">
-  <h2 style="text-align: center; color: #006888; text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); margin-bottom: 20px;">
-    GALLERIA IMMAGINI
-  </h2>
-
-  <!-- Galleria -->
-  <div class="gallery-container"
-       style="display: grid; grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
-              gap: 15px; justify-items: center; align-items: center;">
-    
-    <!-- Thumbnails -->
-    <img src="{{ url_for('static', filename='images/attestati/at1.webp') }}" alt="Attestato 1" class="gallery-thumb">
-    <img src="{{ url_for('static', filename='images/attestati/at.webp') }}" alt="Attestato 2" class="gallery-thumb">
-    <img src="{{ url_for('static', filename='images/attestati/dp.webp') }}" alt="Attestato 3" class="gallery-thumb">
-    <img src="{{ url_for('static', filename='images/attestati/lm1.webp') }}" alt="Attestato 4" class="gallery-thumb">
-    <img src="{{ url_for('static', filename='images/attestati/lp.webp') }}" alt="Attestato 5" class="gallery-thumb">
-    <img src="{{ url_for('static', filename='images/attestati/lt1.webp') }}" alt="Attestato 6" class="gallery-thumb">
-    <img src="{{ url_for('static', filename='images/attestati/pf.webp') }}" alt="Attestato 7" class="gallery-thumb">
-  </div>
-
-  <p style="text-align: center; margin-top: 20px; color: #004f59; font-size: 14px;">
-    *Clicca sulle immagini per ingrandirle
-  </p>
-</div>
-
-<!-- Lightbox -->
-<div id="lightbox"
-     style="display: none; position: fixed; z-index: 9999; top: 0; left: 0;
-            width: 100%; height: 100%; background: rgba(0,0,0,0.8);
-            justify-content: center; align-items: center;">
-  <img id="lightbox-img"
-       src=""
-       style="max-width: 90%; max-height: 90%; border-radius: 10px; box-shadow: 0 0 20px rgba(255,255,255,0.3);">
-</div>
-
-<!-- Script per ingrandimento -->
-<script>
-  const thumbs = document.querySelectorAll('.gallery-thumb');
-  const lightbox = document.getElementById('lightbox');
-  const lightboxImg = document.getElementById('lightbox-img');
-
-  thumbs.forEach(img => {
-    img.style.cursor = 'zoom-in';
-    img.style.width = '100%';
-    img.style.maxWidth = '150px';
-    img.style.height = 'auto';
-    img.style.borderRadius = '6px';
-    img.style.boxShadow = '0 4px 8px rgba(0,0,0,0.15)';
-    img.style.backgroundColor = '#fff';
-    img.style.objectFit = 'contain';
-
-    img.addEventListener('click', () => {
-      lightboxImg.src = img.src;
-      lightbox.style.display = 'flex';
-    });
-  });
-
-  lightbox.addEventListener('click', () => {
-    lightbox.style.display = 'none';
-  });
-</script>
-
-
-    <!-- Stili per mobile -->
-    <style>
-        @media (max-width: 768px) {
-            .home-title p:nth-of-type(1) {
-                font-size: 28px !important;
-            }
-
-            .home-title p:nth-of-type(2) {
-                font-size: 20px !important;
-            }
-
-            .home-title p:nth-of-type(3) {
-                font-size: 16px !important;
-            }
-        }
-    </style>
-
 </section>
+
+<section class="sezione sabbia">
+    <div class="wrap">
+        <h2>Pubblicazioni e tesi</h2>
+        <ul class="elenco">
+            {% call voce('2026', 'What Eric Berne represents to me as a young psychotherapist') %}Manuel Luciani<br>Rivista: The Script<br>Luciani, M. (2026, May). What Eric Berne represents to me as a young psychotherapist. The Script, 56(5).<br><a href="https://platform.itaaworld.com/news/what-eric-berne-represents-to-me-as-a-young-psychotherapist" target="_blank" rel="noopener">platform.itaaworld.com</a><br>Data: 5/2026{% endcall %}
+            {% call voce('2025', "L'analisi didattica dello psicoterapeuta in formazione: un'integrazione psicoanalitica all'analisi transazionale") %}Manuel Luciani<br>Rivista: Psichiatria e Psicoterapia<br>Editore: Neopsiche, 38<br>Luciani, M. (2025). L'analisi didattica dello psicoterapeuta in formazione: un'integrazione psicoanalitica all'analisi transazionale. Neopsiche, 38, pp. 41-62<br>Data: 2025{% endcall %}
+            {% call voce('2025', "Modalità relazionali nel lavoro clinico con l'adolescente e la sua famiglia: un punto di vista psicodinamico integrato") %}Manuel Luciani<br>Rivista: Psichiatria e Psicoterapia<br>Editore: Giovanni Fioriti Editore<br>Luciani, M. (2025). Modalità relazionali nel lavoro clinico con l'adolescente e la sua famiglia: un punto di vista psicodinamico integrato. Psichiatria e Psicoterapia (44) 1-2, pp. 49-75.<br>DOI: <a href="https://doi.org/10.36131/psichpsicoterapia25010204" target="_blank" rel="noopener">10.36131/psichpsicoterapia25010204</a><br>Data: 2025{% endcall %}
+            {% call voce('2024', "La sindrome emergente della personalità autolesionistica in adolescenza: un’ipotesi diagnositca basata sul PDM-2") %}Manuel Luciani<br>Rivista: Psichiatria e Psicoterapia<br>Editore: Giovanni Fioriti Editore<br>Luciani, M. (2024). La sindrome emergente della personalità autolesionistica in adolescenza: un'ipotesi diagnostica basata sul PDM-2. Psichiatria e psicoterapia. 43 (1) 30-48.<br>DOI: <a href="https://doi.org/10.36131/psichpsicoterapia240102" target="_blank" rel="noopener">doi.org/10.36131/psichpsicoterapia240102</a><br>Data: 1/2024{% endcall %}
+            {% call voce('2023', "L’immaginario nella pratica clinica: un caso clinico con il modello della Psicoterapia Psicodinamica Integrata orientata dalla psicoanalisi.") %}Manuel Luciani<br>Tesi Diploma in Psicoterapia, Istituto di Psicoterapia Psicodinamica IPPI, Firenze.<br>Relatore: Alessio Gori<br>Data: 2023{% endcall %}
+            {% call voce('2021', "Le adolescenze come traiettorie esistenziali: una prospettiva clinica") %}Andrea Fontana, Manuel Luciani<br>Titolo del libro: Manuale di psicoterapia umanistica-esistenziale (Biondi, Filastro, a cura di). Editore: Alpes.<br><a href="https://www.alpesitalia.it" target="_blank" rel="noopener">www.alpesitalia.it</a><br>Data: 2021.{% endcall %}
+            {% call voce('2022', "Dismorfia muscolare: quando l'ideale femminile diventa autodistruttivo.") %}Manuel Luciani<br>Articolo divulgativo specialistico neuroscienze su rivista online.<br><a href="https://www.stateofmind.it/2022/10/dismorfia-muscolare-donne/" target="_blank" rel="noopener">State Of Mind</a><br>Data: 13/10/2022{% endcall %}
+            {% call voce('2021', "Il progetto riabilitativo per adulti con disabilità intellettiva e disturbo dello spettro autistico: una teoria integrata.") %}Manuel Luciani<br>Articolo divulgativo specialistico neuroscienze su rivista online.<br><a href="https://www.stateofmind.it/2021/12/disabilita-autismo-riabilitazione/" target="_blank" rel="noopener">State Of Mind</a><br>Data: 20/12/2021{% endcall %}
+            {% call voce('2018', "Rendimento scolastico in adolescenza: metodo di studio, emozioni, dimensione relazionale.") %}Manuel Luciani<br>Articolo divulgativo specialistico neuroscienze su rivista online.<br><a href="https://www.stateofmind.it/2018/10/rendimento-scolastico-adolescenti/" target="_blank" rel="noopener">State Of Mind</a><br>Data: 24/10/2018{% endcall %}
+            {% call voce('2018', "Sex you can: quando parlarne è meglio che vergognarsi.") %}Manuel Luciani<br>Articolo divulgativo.<br><a href="https://iissweb.it/sexlog/sex-you-can-quando-parlarne-e-meglio-che-vergognarsi/" target="_blank" rel="noopener">Istituto Italiano di Sessuologia Scientifica</a><br>Data: 19/3/2018{% endcall %}
+            {% call voce('2018', "Disturbi alimentari e psicosessuologia: quello che il medico non vede.") %}Manuel Luciani<br>Articolo divulgativo.<br><a href="https://iissweb.it/disturbi-alimentari-psicosessuologia-quello-medico-non-vede/" target="_blank" rel="noopener">Istituto Italiano di Sessuologia Scientifica</a><br>Data: 7/3/2018{% endcall %}
+            {% call voce('2018', "Eiaculazione precoce: quando la medicina si chiama 'amore'.") %}Manuel Luciani<br>Articolo divulgativo.<br><a href="https://iissweb.it/eiaculazione-precoce-la-medicina-si-chiama-amore/" target="_blank" rel="noopener">Istituto Italiano di Sessuologia Scientifica</a><br>Data: 16/2/2018{% endcall %}
+            {% call voce('2018', "Incesto e disturbo borderline di personalità: sempre in bilico.") %}Manuel Luciani, Fausto Maria Bonifacio<br>Articolo divulgativo.<br><a href="https://iissweb.it/incesto-disturbo-borderline-personalita-sempre-bilico/" target="_blank" rel="noopener">Istituto Italiano di Sessuologia Scientifica</a><br>Data: 8/2/2018{% endcall %}
+            {% call voce('2018', "Tra sesso e potere: il rapporto tra potere e molestie su luogo di lavoro.") %}Manuel Luciani<br>Articolo divulgativo.<br><a href="https://iissweb.it/sesso-potere-rapporto-potere-molestie-sul-luogo-lavoro/" target="_blank" rel="noopener">Istituto Italiano di Sessuologia Scientifica</a><br>Data: 1/2018{% endcall %}
+            {% call voce('2017', "HIV e adolescenza: prevenzione con i videogiochi") %}Manuel Luciani<br>Articolo divulgativo.<br><a href="https://iissweb.it/sexlog/informazione-ed-educazione/hiv-adolescenza-prevenzione-videogiochi/" target="_blank" rel="noopener">Istituto Italiano di Sessuologia Scientifica</a><br>Data: 7/12/2017{% endcall %}
+            {% call voce('2017', "Donne, muscoli e sessualità: tra normalità e patologia.") %}Manuel Luciani<br>Articolo divulgativo.<br><a href="https://iissweb.it/donne-muscoli-sessualita-normalita-patologia/" target="_blank" rel="noopener">Istituto Italiano di Sessuologia Scientifica</a><br>Data: 26/10/2017{% endcall %}
+            {% call voce('2017', "Centerfold syndrome: quando il partner diventa un oggetto.") %}Manuel Luciani<br>Articolo divulgativo.<br><a href="https://iissweb.it/sexlog/centerfold-syndrome-partner-diventa-un-oggetto/" target="_blank" rel="noopener">Istituto Italiano di Sessuologia Scientifica</a><br>Data: 13/10/2017{% endcall %}
+            {% call voce('2016', "I meccanismi neurali della time-based prospective memory.") %}Manuel Luciani<br>Articolo divulgativo specialistico neuroscienze su rivista online.<br><a href="https://www.stateofmind.it/2016/10/memoria-prospettica-meccanismi-neurali/" target="_blank" rel="noopener">State Of Mind</a><br>Data: 9/10/2016{% endcall %}
+            {% call voce('2017', "Mentalizzazione e organizzazione di personalità in adolescenza: contributo empirico in un compito di ostracismo online.") %}Manuel Luciani<br>Istituzione: Università Lumsa<br>Tesi di laurea magistrale, corso di laurea psicologia clinica del ciclo di vita, LM-51. Relatore, Prof. Andrea Fontana. Correlatore, Prof. Alessio Gori.<br>a.a. 2016-2017{% endcall %}
+            {% call voce('2015', "Ricordarsi di ricordare: meccanismi neurali della time-based prospective memory.") %}Manuel Luciani<br>Istituzione: Università Lumsa<br>Tesi di Laurea in Scienze e tecniche psicologiche, Classe L-24. Relatore: Prof. Marco Costanzi<br>a.a. 2014-2015.{% endcall %}
+        </ul>
+    </div>
+</section>
+
+<section class="sezione">
+    <div class="wrap">
+        <h2>Convegni e seminari</h2>
+        <ul class="elenco">
+            {% call voce('2024', "La posizione psicoanalitica nella psicoterapia e nella formazione dello psicoterapeuta") %}Premio Giovani per l’attività clinica. X Congresso Fiap (Federeazione italiana delle associazioni di psicoterapia). 4-6 Ottobre 2024.<br>Premio Primo posto.<br>Ruolo: Relatore{% endcall %}
+            {% call voce('2024', "La valutazione psicodinamica integrata dell’autolesionismo in adolescenza") %}Formazione Continua in Psicologia-PESI ITALIA, Webinar.<br>Il Webinar avrà tra gli obiettivi quello di definire l’autolesionismo in adolescenza utilizzando gli studi della ricerca internazionale, constatando la presenza di un dibattito nella nosografia e nella classificazione del disturbo.<br>Ruolo: Docente<br>Data: 10/9/2024{% endcall %}
+            {% call voce('2020', "Insegnare, si può? Breve guida all'insegnamento per psicologi, laureati e laureandi in psicologia.") %}Ordine Psicologi Lazio, Consulta Giovani, Webinar.<br>Sempre più colleghi si chiedono come poter accedere all'insegnamento nelle scuole e con la pubblicazione del nuovi bandi di concorso emergono numerosi dubbi a riguardo: a quali classi concorso posso accedere? Quali sono i requisiti richiesti? La Consulta dei Giovani Psicologi del Lazio presenterà un breve documento guida, elaborato con il supporto del Servizio Legale dell'Ordine degli Psicologi del Lazio, rivolto a psicologi, laureati e laureandi in psicologia.<br>Ruolo: Relatore<br>Data: 21/5/2020{% endcall %}
+            {% call voce('2020', "Webinar 'Tirocinando - Secondo incontro di orientamento al tirocinio post-lauream in psicologia") %}Ordine Psicologi Lazio, Consulta Giovani, Webinar.<br>La Consulta dei Giovani Psicologi del Lazio organizza quest'anno un secondo incontro per aiutarti a decidere al meglio il percorso di tirocinio da intraprendere, a saperne di più sugli aspetti normativi, le scadenze, gli ambiti di preferenza e le aspettative legate a questo percorso.<br>Ruolo: Relatore<br>Data: 12/5/2020{% endcall %}
+            {% call voce('2020', "L'importanza del momento presente - Come trovare la giusta concentrazione - i nemici della mente.") %}Online, Canale Youtube. Boxelive.<br>Parliamo dell'importanza del momento presente, e di come ci siano alcuni fattori che ci impediscono di trovare la giusta concentrazione per porre in essere atteggiamenti vincenti. Analizzeremo alcuni costrutti e poi faremo un test dove ognuno potrà partecipare. Il test mirerà a sottolineare come alcuni fattori possono essere di ostacolo alla nostra concentrazione. Con noi ci sarà lo psicologo Manuel Luciani<br>Ruolo: Relatore<br>Data: 5/4/2020{% endcall %}
+            {% call voce('2020', "Tirocinando - Incontro di orientamento al tirocinio post-lauream in psicologia") %}Casa della partecipazione, via Sabelli 88A, Roma. Ordine Psicologi Lazio Consulta Giovani.<br>Hai appena terminato la laurea magistrale e ora non ti resta che iniziare il tirocinio, l'ultimo passo che ti separa dall'abilitazione! Ma dove farlo? In che tipo di struttura? In Italia o all'estero? La Consulta dei Giovani Psicologi del Lazio ti aiuterà a decidere al meglio il percorso di tirocinio da intraprendere, a saperne di più sugli aspetti normativi, le scadenze, gli ambiti di preferenza e le aspettative legate a questo percorso.<br>Ruolo: Relatore<br>Data: 27/1/2020{% endcall %}
+            {% call voce('2019', "Lo spettro autolesionistico in adolescenza") %}Congresso SIPSIC (Società Italiana di Psicoterapia), Bologna.<br>Presentazione sezione poster<br>Ruolo: Relatore<br>Data: 5/10/2019{% endcall %}
+            {% call voce('2019', "Addiction e spettro autolesionistico in adolescenza.") %}Congresso SIPSIC (Società Italiana di Psicoterapia). Bologna. Simposio<br>Ruolo: Relatore<br>Data: 5/10/2019{% endcall %}
+        </ul>
+    </div>
+</section>
+
+<section class="sezione sabbia">
+    <div class="wrap">
+        <h2>Galleria immagini</h2>
+        <div class="galleria">
+            {% for f in ['at1', 'at', 'dp', 'lm1', 'lp', 'lt1', 'pf'] %}
+            <button type="button"><img src="{{ url_for('static', filename='images/attestati/' ~ f ~ '.webp') }}" alt="Attestato {{ loop.index }}" loading="lazy"></button>
+            {% endfor %}
+        </div>
+        <p>*Clicca sulle immagini per ingrandirle</p>
+    </div>
+</section>
+
+<dialog class="lightbox"><img src="" alt=""></dialog>
+<script>
+{
+    const box = document.querySelector('.lightbox');
+    const grande = box.querySelector('img');
+    document.querySelectorAll('.galleria button').forEach(b => b.addEventListener('click', () => {
+        const img = b.querySelector('img');
+        grande.src = img.src;
+        grande.alt = img.alt;
+        box.showModal();
+    }));
+    box.addEventListener('click', () => box.close());
+}
+</script>
 {% endblock %}

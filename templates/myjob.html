@@ -3,123 +3,41 @@
 {% block title %}Di cosa mi occupo{% endblock %}
 
 {% block content %}
-<section style="max-width: 100%; margin: 0 auto;">
+<div class="testata-pagina"><div class="wrap"><h1>Di cosa mi occupo</h1></div></div>
 
-    <!-- Titolo principale con sfondo crema e blu scuro nel testo -->
-    <div style="padding: 15px; text-align: center; 
-                font-size: 33px; font-weight: bold; color: #006888;
-                text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); border-radius: 5px;">
-        DI COSA MI OCCUPO
-    </div>
-
-    <br>
-    
-    <!-- Sezione 1: Psicoterapia e Psicoterapia Online -->
-    <div style="background: rgba(245, 241, 233, 0.5); padding: 20px; border-radius: 5px; margin-bottom: 40px;">
-        <!-- Titolo della sezione -->
-        <h2 style="text-align: center; color: #006888; 
-                   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); margin-bottom: 10px;">
-            PSICOTERAPIA E PSICOTERAPIA ONLINE
-        </h2>
-        <h3 style="text-align: center; color: #006888; font-size: 16px; margin-bottom: 20px;">
-            Santa Marinella, Civitavecchia
-        </h3>
-        
-        <!-- Contenitore flessibile per immagine e testo -->
-        <div style="display: flex; align-items: center; justify-content: center; gap: 40px; flex-wrap: wrap;">
-            <!-- Immagine a sinistra, centrata -->
-            <div class="img-col desktop-only">
-                <img src="{{ url_for('static', filename='images/2.webp') }}" alt="Psicoterapia">
-            </div>
-            <!-- Testo a destra -->
-            <div style="flex: 2; text-align: justify;">
-                <p><strong>LA PSICOTERAPIA PSICODINAMICA INTEGRATA</strong><br>
-                    È il Metamodello per la cura in Psicoterapia che ho appreso e continuo ad approfondire anche dopo il diploma in qualità di Tutor presso l’Istituto di Psicoterapia Psicodinamica Integrata con sede a Firenze. Questo Metamodello rappresenta la cornice di riferimento centrale del mio approccio psicoterapico.
-                </p>
-                <p><strong>LA PSICOTERAPIA FOCALIZZATA SUL TRANSFERT</strong><br>
-                    La Transference-Focused Psychotherapy è il prodotto del gruppo diretto da Otto Kernberg presso il Personality Disorders Institute del Weill Cornell Medical College. Ricopre un posto di rilievo tra le psicoterapie basate sull’evidenza.
-                </p>
-                <p><strong>L’ANALISI TRANSAZIONALE</strong><br>
-                    L’Analisi Transazionale è una teoria della personalità ed un sistema di psicoterapia, con applicazioni anche nel Counseling, per i Gruppi e nel mondo delle Organizzazioni. È stata ideata sin dalla metà degli anni ’50 da Eric Berne. A mio parere è un modo di intendere la psiche molto intuitivo e comprensibile, che permette al paziente di conoscersi meglio senza perdere la profondità dell’eredità psicoanalitica.
-                </p>
+<section class="sezione">
+    <div class="wrap">
+        <h2>Psicoterapia e psicoterapia online</h2>
+        <p class="luoghi">Santa Marinella, Civitavecchia</p>
+        <div class="servizio">
+            <img class="disegno" src="{{ url_for('static', filename='images/2.webp') }}" alt="Psicoterapia">
+            <div class="approcci">
+                <h3>La Psicoterapia Psicodinamica Integrata</h3>
+                <p>È il Metamodello per la cura in Psicoterapia che ho appreso e continuo ad approfondire anche dopo il diploma in qualità di Tutor presso l’Istituto di Psicoterapia Psicodinamica Integrata con sede a Firenze. Questo Metamodello rappresenta la cornice di riferimento centrale del mio approccio psicoterapico.</p>
+                <h3>La Psicoterapia Focalizzata sul Transfert</h3>
+                <p>La Transference-Focused Psychotherapy è il prodotto del gruppo diretto da Otto Kernberg presso il Personality Disorders Institute del Weill Cornell Medical College. Ricopre un posto di rilievo tra le psicoterapie basate sull’evidenza.</p>
+                <h3>L’Analisi Transazionale</h3>
+                <p>L’Analisi Transazionale è una teoria della personalità ed un sistema di psicoterapia, con applicazioni anche nel Counseling, per i Gruppi e nel mondo delle Organizzazioni. È stata ideata sin dalla metà degli anni ’50 da Eric Berne. A mio parere è un modo di intendere la psiche molto intuitivo e comprensibile, che permette al paziente di conoscersi meglio senza perdere la profondità dell’eredità psicoanalitica.</p>
             </div>
         </div>
     </div>
-    
-    <!-- Sezione 2: Sostegno, Prevenzione e Riabilitazione -->
-    <div style="background: rgba(245, 241, 233, 0.5); padding: 20px; border-radius: 5px;">
-        <!-- Titolo della sezione -->
-        <h2 style="text-align: center; color: #006888; 
-                   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); margin-bottom: 10px;">
-            SOSTEGNO, PREVENZIONE E RIABILITAZIONE
-        </h2>
-        <h3 style="text-align: center; color: #006888; font-size: 16px; margin-bottom: 20px;">
-            Santa Marinella, Civitavecchia, Ostia
-        </h3>
-        
-        <!-- Contenitore flessibile per testo e immagine -->
-        <div style="display: flex; align-items: center; justify-content: center; gap: 40px; flex-wrap: wrap;">
-            <!-- Testo a sinistra -->
-            <div style="flex: 2; text-align: justify;">
-                <p><strong>SOSTEGNO PSICOLOGICO O CONSULENZA</strong><br>
-                    Si rivolge al singolo individuo, affrontando tematiche come la genitorialità. Offrire un sostegno psicologico significa cercare insieme un modo per superare un momento di stress o difficoltà.
-                </p>
-                <p><strong>PREVENZIONE</strong><br>
-                    L’obiettivo è promuovere il benessere psicofisico tramite la creazione di un progetto ad hoc, che può essere strutturato in base al tipo di intervento richiesto. Gli ambiti spaziano da scuole a contesti sportivi.
-                </p>
-                <p><strong>SERVIZIO RIABILITATIVO</strong><br>
-                    L’esperienza maturata nella Riabilitazione per adulti ed adolescenti con disturbi del neurosviluppo mi ha portato a sviluppare un metodo di intervento in cui la relazione è al centro del progetto.
-                </p>
-            </div>
-            <!-- Immagine a destra, centrata -->
-            <div class="img-col desktop-only">
-                <img src="{{ url_for('static', filename='images/1a.webp') }}" alt="Riabilitazione">
-            </div>
-        </div>
-    </div>
-
 </section>
 
-<!-- CSS per layout responsive -->
-<style>
-    .section-flex {
-        display: flex;
-        gap: 40px;
-        align-items: flex-start;
-        justify-content: center;
-        flex-wrap: nowrap;
-    }
-
-    .img-col {
-        flex: 1;
-        text-align: center;
-    }
-
-    .img-col img {
-        width: 70%;
-        height: auto;
-        border-radius: 4px;
-    }
-
-    .text-col {
-        flex: 2;
-        text-align: justify;
-    }
-
-    /* Nasconde immagini su mobile e resetta layout in colonna */
-    @media (max-width: 768px) {
-        .desktop-only {
-            display: none !important;
-        }
-
-        .section-flex {
-            flex-direction: column;
-            gap: 20px;
-        }
-
-        .text-col {
-            width: 100%;
-        }
-    }
-</style>
+<section class="sezione sabbia">
+    <div class="wrap">
+        <h2>Sostegno, prevenzione e riabilitazione</h2>
+        <p class="luoghi">Santa Marinella, Civitavecchia, Ostia</p>
+        <div class="servizio inverso">
+            <div class="approcci">
+                <h3>Sostegno psicologico o consulenza</h3>
+                <p>Si rivolge al singolo individuo, affrontando tematiche come la genitorialità. Offrire un sostegno psicologico significa cercare insieme un modo per superare un momento di stress o difficoltà.</p>
+                <h3>Prevenzione</h3>
+                <p>L’obiettivo è promuovere il benessere psicofisico tramite la creazione di un progetto ad hoc, che può essere strutturato in base al tipo di intervento richiesto. Gli ambiti spaziano da scuole a contesti sportivi.</p>
+                <h3>Servizio riabilitativo</h3>
+                <p>L’esperienza maturata nella Riabilitazione per adulti ed adolescenti con disturbi del neurosviluppo mi ha portato a sviluppare un metodo di intervento in cui la relazione è al centro del progetto.</p>
+            </div>
+            <img class="disegno" src="{{ url_for('static', filename='images/1a.webp') }}" alt="Riabilitazione">
+        </div>
+    </div>
+</section>
 {% endblock %}
